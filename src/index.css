@@ -1,0 +1,539 @@
+body {
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #000;
+  color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 90%;
+  max-width: 1200px;
+  border: 2px solid #fff;
+}
+
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #000;
+  color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 100%;
+  border: 2px solid #fff;
+}
+
+.nav-bar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #000;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #fff;
+  width: 100%;
+}
+
+.nav-bar ul {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+}
+
+.nav-bar li {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.nav-bar li a {
+  text-decoration: none;
+  color: #fff;
+  padding: 10px;
+}
+
+.home h1 {
+  text-align: center;
+  color: #fff;
+}
+
+.enemigo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #000;
+  color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 100%;
+  border: 2px solid #fff;
+}
+
+.enemigo h1 {
+  text-align: center;
+  color: #fff;
+}
+
+.enemigo table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.enemigo table th,
+.enemigo table td {
+  padding: 10px;
+  border: 1px solid #fff;
+}
+
+.enemigo table th {
+  background-color: #000;
+  color: #fff;
+}
+
+.crearEnemigo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #000;
+  color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 100%;
+  border: 2px solid #fff;
+}
+
+.crearEnemigo h1 {
+  text-align: center;
+  color: #fff;
+}
+
+.crearEnemigo form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 500px;
+  background-color: #000;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #fff;
+}
+
+.crearEnemigo label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.crearEnemigo input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  background-color: #000;
+  color: #fff;
+}
+
+.crearEnemigo button {
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.actualizarEnemigo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #000;
+  color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 100%;
+  border: 2px solid #fff;
+}
+
+.actualizarEnemigo h1 {
+  text-align: center;
+  color: #fff;
+}
+
+.actualizarEnemigo form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 500px;
+  background-color: #000;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #fff;
+}
+
+.actualizarEnemigo label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.actualizarEnemigo input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  background-color: #000;
+  color: #fff;
+}
+
+.actualizarEnemigo button {
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.nivel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #000;
+  color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 100%;
+  border: 2px solid #fff;
+}
+
+.nivel h1 {
+  text-align: center;
+  color: #fff;
+}
+
+.nivel table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.nivel table th,
+.nivel table td {
+  padding: 10px;
+  border: 1px solid #fff;
+}
+
+.nivel table th {
+  background-color: #000;
+  color: #fff;
+}
+
+.crearNivel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #000;
+  color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 100%;
+  border: 2px solid #fff;
+}
+
+.crearNivel h1 {
+  text-align: center;
+  color: #fff;
+}
+
+.crearNivel form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 500px;
+  background-color: #000;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #fff;
+}
+
+.crearNivel label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.crearNivel input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  background-color: #000;
+  color: #fff;
+}
+
+.crearNivel button {
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.actualizarNivel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #000;
+  color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 100%;
+  border: 2px solid #fff;
+}
+
+.actualizarNivel h1 {
+  text-align: center;
+  color: #fff;
+}
+
+.actualizarNivel form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 500px;
+  background-color: #000;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #fff;
+}
+
+.actualizarNivel label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.actualizarNivel input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  background-color: #000;
+  color: #fff;
+}
+
+.actualizarNivel button {
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.nivelEnemigo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #000;
+  color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 100%;
+  border: 2px solid #fff;
+}
+
+.nivelEnemigo h1 {
+  text-align: center;
+  color: #fff;
+}
+
+.nivelEnemigo table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.nivelEnemigo table th,
+.nivelEnemigo table td {
+  padding: 10px;
+  border: 1px solid #fff;
+}
+
+.nivelEnemigo table th {
+  background-color: #000;
+  color: #fff;
+}
+
+.crearNivelEnemigo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #000;
+  color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 100%;
+  border: 2px solid #fff;
+}
+
+.crearNivelEnemigo h1 {
+  text-align: center;
+  color: #fff;
+}
+
+.crearNivelEnemigo form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 500px;
+  background-color: #000;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #fff;
+}
+
+.crearNivelEnemigo label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.crearNivelEnemigo input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  background-color: #000;
+  color: #fff;
+}
+
+.crearNivelEnemigo button {
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.actuaizarNivelEnemigo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #000;
+  color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 100%;
+  border: 2px solid #fff;
+}
+
+.actuaizarNivelEnemigo h1 {
+  text-align: center;
+  color: #fff;
+}
+
+.actuaizarNivelEnemigo form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 500px;
+  background-color: #000;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #fff;
+}
+
+.actuaizarNivelEnemigo label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.actuaizarNivelEnemigo input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  background-color: #000;
+  color: #fff;
+}
+
+.actuaizarNivelEnemigo button {
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
